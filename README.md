@@ -7,6 +7,12 @@ An interactive telecom churn predictor: an ANN classifier with per-customer expl
 
 ---
 
+## Verified scope and validation
+
+- **Functional / data scope:** The committed [telecom dataset](data/customer_churn.csv) contains **7,043 customer rows**, including **1,869 labelled churn** (26.5% of raw rows); the [unlabelled sample file](data/sample_customers.csv) contains 200 rows for batch scoring.
+- **Automated validation:** 33 pytest tests passed; **92% measured Python statement coverage** for the `churn` package in the Python 3.10 job (301 statements, 23 missed) ([GitHub Actions run, 2026-12-18](https://github.com/Shashank17singh/Customer-Churn-Prediction/actions/runs/50376087201), commit `2e2ac8a`). This is statement coverage for the named package, not whole-system or branch coverage.
+- **Measurement limits:** The model comparison table below contains previously reported training results; it was not independently rerun in this audit. Raw CSV counts are not the cleaned training-set size; live performance is not benchmarked.
+
 ## Overview
 
 Customer churn is the rate at which customers discontinue subscriptions. This project trains an Artificial Neural Network (ANN) on 7,043 telecom customer accounts (~27% churn rate) and wraps it in an interactive Streamlit application. Users can score individual customers, analyze individual risk drivers, score uploaded batch CSV files, explore demographic distributions, and inspect diagnostic performance metrics.
