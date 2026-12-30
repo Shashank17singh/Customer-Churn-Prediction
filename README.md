@@ -1,6 +1,19 @@
-# Customer Churn Prediction
+<div align="center">
 
-An interactive telecom churn predictor: an ANN classifier with per-customer explanations, batch scoring and model diagnostics, served through Streamlit.
+# Customer Churn Prediction - Telecom ANN Classifier
+
+**An interactive telecom churn predictor using an ANN classifier with per-customer explanations, batch CSV scoring, and model diagnostics**
+
+![Python](https://img.shields.io/badge/Python-Data%20Science-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-ANN%20Classifier-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Preprocessing-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+</div>
+
+---
+
+![Customer Churn Prediction System Architecture](Customer-Churn-Prediction.jpg)
 
 > **Live Deployments:**
 > * **Interactive Streamlit App:** [customer-telecom-churn.streamlit.app](https://customer-telecom-churn.streamlit.app/)
