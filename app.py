@@ -36,6 +36,11 @@ st.set_page_config(page_title=APP_NAME, layout="wide")
 
 CUSTOM_CSS = """
 <style>
+[data-testid="stMainBlockContainer"] { padding-top: 3.75rem; padding-bottom: 1rem; }
+[data-testid="stMainBlockContainer"] h1 { padding-top: 0.5rem; }
+[data-testid="stSidebarHeader"] { position: absolute; right: 0; z-index: 1; }
+[data-testid="stSidebarUserContent"] { padding-bottom: 1rem; }
+[data-testid="stSidebarUserContent"] :is(h1, h2, h3) { padding-right: 2.5rem; }
 /* Hallmark & UI/UX Pro Max Design System · Retention Analytics
  * Theme: Modern Dark Slate (#0d1117) with Amber/Orange Accent (#f97316)
  */
